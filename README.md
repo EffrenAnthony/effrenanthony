@@ -1,25 +1,134 @@
-<h1 align="center">Hi 👋, I'm Anthony</h1>
-<h3 align="center">Full Stack Developer who love innovation</h3>
+<h1 align="center">Hi 👋, I'm Effren Anthony</h1>
+<h3 align="center">Full Stack Developer · AI Builder · Founder & CEO of <a href="https://getbable.com">Bable</a> 🚀</h3>
 
-- 🌱 I’m currently learning **in MITxPro**
-
-- 👨‍💻 All of my projects are available at [https://effrenanthony.vercel.app/](https://effrenanthony.vercel.app/)
-
-- 📝 I regularly write articles on [...coming soon](...coming soon)
-
-- 💬 Ask me about **react js, mongo db, express, node js or any web technology that we can learn together :).**
-
-- 📫 How to reach me **effrenanthony2704@gmail.com**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/effrenanthony/](https://www.linkedin.com/in/effrenanthony/)
-
-- ⚡ Fun fact **I love to work with Startups**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/etony27" target="blank"><img align="center" src="https://seeklogo.com/images/T/twitter-logo-A84FE9258E-seeklogo.com.png" alt="etony27" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/effrenanthony/" target="blank"><img align="center" src="https://image.flaticon.com/icons/png/512/174/174857.png" alt="effrenanthony/" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Civil+engineer+turned+software+developer+%F0%9F%8F%97%EF%B8%8F%E2%9E%A1%EF%B8%8F%F0%9F%92%BB;Building+AI+agents+that+actually+ship+%F0%9F%A4%96;React+%2B+Next.js+%2B+Node+%2B+LLMs+%E2%9D%A4%EF%B8%8F;From+Arequipa%2C+Peru+%F0%9F%8C%8B" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://effrenanthony.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/effrenanthony/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/etony27"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://getbable.com"><img src="https://img.shields.io/badge/Bable-AI_Consultancy-7C3AED?style=for-the-badge" /></a>
+  <a href="mailto:effrenanthony2704@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+
+## 🧑‍💻 About me
+
+- 🏗️ I started as a **civil engineer**. I used to calculate beams; now I calculate re-renders.
+- 💼 **Web UI Developer @ Globant**, building frontends for big enterprise clients.
+- 🚀 **Founder & CEO @ [Bable](https://getbable.com)**, an AI implementation consultancy: AI diagnosis, AI agents, custom software, and staff augmentation.
+- 🤖 These days I'm into **AI agents, LLM apps, MCP servers, and agentic workflows** that solve real business problems (not just demos).
+- 🌱 Currently learning: **multi-agent systems, evals, and teaching LLMs to stop hallucinating** (wish me luck).
+- 🏆 Startup addict: several ventures, some wins (hi, TrepCamp NYU 👋), some lessons.
+- 💬 Ask me about **React, Next.js, Angular → React migrations, Node, MongoDB, Supabase, or AI agents**.
+- 📫 Reach me at **effrenanthony2704@gmail.com**
+
+---
+
+## 🕵️ "Wait… where are all your repos?"
+
+Great question. If you can't find my best projects here, they're probably:
+
+| 📍 Location | 🤐 Status |
+|---|---|
+| 🏰 Somewhere in a magical castle | Protected by an NDA and a mouse with lawyers |
+| ☁️ Floating in the cloud | Owned by a company whose logo is literally a cloud |
+| 🌐 Inside Globant's private repos | Doing great, can't show you, trust me |
+| 🚀 At [Bable](https://getbable.com) | Making clients money (ask nicely and maybe I'll show you a demo) |
+| 🧠 In my head | 37 side-project ideas, 2 commits each |
+
+> *"My best code is private. My worst code is public. This is that public profile."* 😅
+
+---
+
+## 🤖 AI & LLM Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel_AI_SDK-000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-6E56CF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000?style=flat-square&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pinecone-000?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
+</p>
+
+## 🛠️ Languages, Frameworks & Tools
+
+**Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,tailwind,sass,redux,vite,webpack,gatsby,flutter,dart,electron,threejs" />
+</p>
+
+**Backend & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,py,django,graphql,mongodb,postgres,mysql,supabase,firebase" />
+</p>
+
+**AI / ML**
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+</p>
+
+**Cloud, DevOps & Testing**
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,gcp,aws,docker,nginx,heroku,githubactions,git,github,bash,jest" />
+</p>
+
+**Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,xd" />
+</p>
+
+---
+
+## 🔭 What I'm building lately
+
+- 🧪 **AI diagnostic platform**: helps companies figure out where AI actually makes them money
+- 📚 **Interactive AI learning experiences**: explaining how LLMs work without the 40-slide PowerPoint
+- 🎓 **AI for universities**: automating teacher busywork so they can teach
+- 🏗️ **AI x Civil Engineering**: my two worlds finally talking to each other
+- 🎮 **Browser games & hologram experiments**: because not everything has to be a B2B SaaS
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EffrenAnthony&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EffrenAnthony&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EffrenAnthony&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center"><i>(Numbers would be 10x bigger if private client repos counted. Just saying. 😎)</i></p>
+
+---
+
+## ⚡ Fun facts
+
+- 🌋 I code with a view of a volcano (Arequipa things).
+- 🤝 I love working with **startups**: chaos is my favorite framework.
+- ☕ `while (coffee) { ship(); }`
+- 🐛 It's not a bug, it's an undocumented AI feature.
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=EffrenAnthony&color=7C3AED&style=flat-square&label=Profile+views" />
+</p>
+
+<h3 align="center">Let's build something cool together 🚀</h3>
